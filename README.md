@@ -146,3 +146,4 @@ Workload Identity Federation を介して GitHub Actions でデプロイ）、�
 ## ライセンス
 
 [MIT](LICENSE)
+# ec-tamplate
