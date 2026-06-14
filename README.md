@@ -1,4 +1,4 @@
-# ec — Eコマーステンプレート Monorepo
+# ec-template — Eコマーステンプレート Monorepo
 
 Turborepo の monorepo として構築された、本番運用に耐えるEコマースのスターターです。
 **フロントエンド**は **Vercel** にデプロイする Next.js 15（App Router）アプリで、
@@ -52,7 +52,7 @@ Turborepo の monorepo として構築された、本番運用に耐えるEコ�
 ## リポジトリ構成
 
 ```
-ec/
+ec-template/
 ├── apps/
 │   ├── frontend/         # Next.js 15 フロントエンド（Vercel にデプロイ）
 │   └── backend/          # Medusa v2 サーバー（Cloud Run にデプロイ）
@@ -146,5 +146,3 @@ Workload Identity Federation を介して GitHub Actions でデプロイ）、�
 ## ライセンス
 
 [MIT](LICENSE)
-# ec-tamplate
-# ec-tamplate

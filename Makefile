@@ -1,4 +1,4 @@
-# ec monorepo 用の便利ターゲット集。
+# ec-template monorepo 用の便利ターゲット集。
 # README.md や docs/deployment.md に記載されているのと同じコマンドをラップしています。
 
 COMPOSE_FILE := apps/backend/docker-compose.yml

@@ -11,6 +11,6 @@
 # terraform {
 #   backend "gcs" {
 #     bucket = "<PROJECT_ID>-tf-state"
-#     prefix = "ec/infra/terraform"
+#     prefix = "ec-template/infra/terraform"
 #   }
 # }

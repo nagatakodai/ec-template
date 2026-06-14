@@ -5,7 +5,7 @@
 project_id = "my-gcp-project-id"
 
 # Workload Identity Federation 経由でのデプロイを許可する GitHub リポジトリ(owner/repo)。
-github_repo = "my-org/ec"
+github_repo = "my-org/ec-template"
 
 # --- リージョン(デフォルトは asia-northeast1)---
 region = "asia-northeast1"
